@@ -1,5 +1,7 @@
 Gunpowder can be crafted from 6 Saltpeter, 1 Sulfur, 1 Charcoal and 1 Water Bottle (the bottle is returned).
 
+![Gunpowder Crafting Recipe](https://i.imgur.com/w5fAdi3.png)
+
 ## Saltpeter
 
 Saltpeter is a very common resource that is dropped from Saltpeter Ore, which spawns in plenty from height 30 to height 70.
