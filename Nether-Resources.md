@@ -23,3 +23,11 @@ Magma Blocks are crafted from netherrack or any stone and a lava bucket.
 Glowstone can be obtained by smelting some sulfur.
 
 ![Glowstone Crafting](https://i.imgur.com/x77Hvbr.png)
+
+## Nether Quartz
+
+Nether Quartz is dropped from Quartz Ore, which generates in the Overworld from height 10 to height 30, but in fairly large amounts.
+
+Quartz Ore generation is configurable.
+
+![Quartz Ore](https://i.imgur.com/JvOTs8Y.png)
