@@ -14,6 +14,6 @@ Creeper Heads are crafted by combining a Zombie Head with some Gunpowder.
 
 ## Wither Skeleton Skull
 
-Wither Skeleton Skulls are obtained by smelting a Skeleton Skull. Not that you really need them, though. Nether Stars can be crafted too, and their crafting recipe has nothing to do with Wither Skeleton Skulls.
+Wither Skeleton Skulls are obtained by smelting a Skeleton Skull. Not that you really need them, though. [Nether Stars](https://github.com/Nullcaller/RealisticDrops/wiki/Nether-Stars) can be crafted, and their crafting recipe has absolutely nothing to do with Wither Skeleton Skulls.
 
 ![Wither Skeleton Skull](https://i.imgur.com/gtVR86f.png)
