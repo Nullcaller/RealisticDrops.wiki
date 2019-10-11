@@ -1,4 +1,4 @@
-If you're playing on peaceful, you probably don't fancy going into the Nether. So, I made nether resources craftable.
+If you're playing on peaceful, you probably don't fancy going into The Nether. So, I made nether resources craftable.
 
 ## Netherrack
 
