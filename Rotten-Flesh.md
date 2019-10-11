@@ -1,0 +1,1 @@
+Rotten Flesh is crafted from any raw meat and a poisonous potato.
