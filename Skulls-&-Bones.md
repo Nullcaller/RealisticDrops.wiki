@@ -1,5 +1,7 @@
 Skulls and bones now drop from every single mob. But they differ in how they drop.
 
+![Skulls and bones drop from villagers](https://i.imgur.com/2eynEmk.png)
+
 ## Bones
 
 Bones drop from every mob. For each 5HP of the mob's max health, one bone is dropped. That base drop amount is multiplied by 1+<tool's looting level>. A minimum of 1 bone is always dropped.
