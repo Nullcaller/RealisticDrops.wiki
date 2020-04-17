@@ -1,6 +1,6 @@
 Skulls and bones now drop from every single mob. But they differ in how they drop.
 
-_Values marked like this are configurable._
+_Values written in italic are configurable._
 
 ![Skulls and bones drop from villagers](https://i.imgur.com/2eynEmk.png)
 
