@@ -22,3 +22,7 @@ That is, of course, if you're using the default configuration.
 Skulls are dropped from every mob with a certain chance. The base chance is _5%_ multiplied by 1+<tool's looting level>. For each 1HP of the mob's max health, _4%_ are added. No more than 1 skull is dropped from 1 mob.
 
 Thus, you'll always get a skull from a villager with a tool that has a looting level of three. That is, of course, if you're using the default configuration.
+
+## Other
+
+You can make any item drop with skulls & bones from any mob. They can be either skull-like or bone-like in how they drop. To make an item drop from any mob, just place its id in the appropriate list in mod's config file.
